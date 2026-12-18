@@ -15,7 +15,10 @@ SECRET_KEY = 'django-insecure-r+1!8tg%=t89--hbc00=6ls9tj8t*+15z56ev&16vhb@sv%6i3
 DEBUG = True
 ALLOWED_HOSTS = []
 
-INSTALLED_APPS = [
+
+# Application definition
+
+INSTALLED_APPS = ['blog',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
